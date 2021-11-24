@@ -1,1 +1,1 @@
-<img src="https://github.com/Dzhango/cse-110-team-6/blob/main/admin/branding/5046144.png" alt="a walking raccoon" width="50"/> Provided by Productive Raccoons, Date: 2021
+<img src="https://github.com/Dzhango/cse-110-team-6/blob/main/admin/branding/5046144.png" alt="a walking raccoon" width="80"/> Provided by Productive Raccoons, Date: 2021
