@@ -1,1 +1,1 @@
-![a walking raccoon](https://github.com/Dzhango/cse-110-team-6/blob/main/admin/branding/5046144.png) Provided by Productive Raccoons, Date: 2021
+![a walking raccoon](https://github.com/Dzhango/cse-110-team-6/blob/main/admin/branding/5046144.png =50x) Provided by Productive Raccoons, Date: 2021
