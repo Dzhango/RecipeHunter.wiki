@@ -1,5 +1,3 @@
-## Team Page of 
-## Productive Raccoons
 ![A Raccoon with a cooking hat](https://github.com/Dzhango/cse-110-team-6/blob/main/admin/branding/PierreCook.png)<br>
 Raccoon is an animal with their own territory, so are we. We are proficient in our own field -- front-end developers, back-end developers, designers, team leaders, testers, etc. But we are more than that. We value communication and unity. We are collaborators that scavenge for treasures together. We value trust, courage, and creativity. Just as in our name, we are the productive raccoons with productivity. The special hand of the raccoon is gonna create a better world for you. <br>
 ## Meet our members:
