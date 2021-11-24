@@ -28,8 +28,8 @@ Raccoon is an animal with their own territory, so are we. We are proficient in o
   - Hi, I'm an exchange student from Fudan University. I'm a huge fan of indie/electronic music. I also love hiking and travelling.
   - https://lumoshr.github.io/CSE110-Lab01/
 
-## Team Video
-link
+## Team Intro Video
+[link to the video](https://github.com/Dzhango/cse-110-team-6/blob/main/admin/videos/teamintro.mp4)
 
 ## How to join us
 We welcome anyone to join and contribute! Please email randomemail@gmail.com
