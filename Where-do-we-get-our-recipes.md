@@ -1,0 +1,1 @@
+Our recipes are from the API spoonacular. We credit the creators of the recipes by including the name of the website/blog along with a hyperlink to the relevant page. For further terms and conditions about this API, please refer to this link: https://spoonacular.com/food-api/terms
