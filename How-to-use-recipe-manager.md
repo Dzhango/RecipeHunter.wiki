@@ -62,17 +62,18 @@ At the bottom left, there is a list of ingredients required by the recipe. The -
 At the bottom right, there is a list of steps for cooking the recipe. At the top, it will tell you what equipment is needed. Follow the steps as you like, and enjoy your meal!
 
 ## Fridge :tomato:
+"Fridge" is a feature we created for finding recipes by ingredients. Have some ingredients in the fridge but do not know what to cook? Click on the "Fridge" page. Type in some ingredients' names on the search bar on the left. A list of ingredient cards that matches the name will pop up with pictures. Click on the ingredients card, the ingredients will be added to the list on the right. Then you can click the search button on the button of the page. It will lead you to the Main Page with a list of recipes that utilize the ingredients you provide!
 
 ## Common Questions :question:
 
 ## A list of available functions :pencil2:
-* [Search a recipe]()
-* [Search with filters]()
-* [Save recipes locally (My Recipe)]()
-* [Add note to saved recipes]()
-* [Search recipe according to provided ingredients]()
-* [View a recipe's nutrition information]()
-* [View a recipe's time-to-cook]()
-* [Change the ingredients amount according to serving size]()
-* [Find the required equipment quickly]()
-* [Add a recipe from Internet]()
+* [Search a recipe](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Home-Page)
+* [Search with filters](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Home-Page)
+* [Save recipes locally (My Recipe)](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#My-Recipes)
+* [Add note to saved recipes](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#My-Recipes)
+* [Search recipe according to provided ingredients](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Fridge
+* [View a recipe's nutrition information](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Individual-Recipe-Page)
+* [View a recipe's time-to-cook](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Individual-Recipe-Page)
+* [Change the ingredients amount according to serving size](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Individual-Recipe-Page)
+* [Find the required equipment quickly](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#Individual-Recipe-Page)
+* [Add a recipe from Internet](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#My-Recipes)
