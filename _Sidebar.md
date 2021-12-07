@@ -1,4 +1,4 @@
-# My menu
+# Side Bar
 * [Home](https://github.com/Dzhango/cse-110-team-6/wiki)
 * Technical documentation
   * [How To Contribute](https://github.com/Dzhango/cse-110-team-6/wiki/Contribution-Rules)
