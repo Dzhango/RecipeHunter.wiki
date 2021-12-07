@@ -1,6 +1,7 @@
 # My menu
 * [Home][home]
 * [Technical documentation][techdocs]
+  * [GitHub Repository Structure](https://github.com/Dzhango/cse-110-team-6/wiki/GitHub-Repository-Structure)
 * [User manual][usermanual]
 * [Our team][ourteam]
 
