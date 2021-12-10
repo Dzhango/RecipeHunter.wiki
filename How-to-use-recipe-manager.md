@@ -13,7 +13,7 @@ Clicked on the page, you will be landed to the home page:
 
 ## Home Page :house:
 When you landed on the home page, there will be a list of recipes shown. Those are default recipes and are only a tiny bit of our entire recipe dataset!<br>
-PlaceHolder For Finished UI.<br>
+<br>
 To __search for recipes__, click the search bar. Type in any recipes you want to search for, and click the icon on the right.<br>
 PlaceHolder For Finished UI.<br>
 Now a list of recipes will pop up for you!<br>
@@ -45,21 +45,18 @@ If you don't feel like deleting, click "cancel", nothing will change <br>
 PlaceHolder For Finished UI. <br>
 
 ## Individual Recipe Page
-Each individual recipe page is divided into four parts. <br>
-### Top-left: Image and Recipe Note
-At the top left is a picture of finished cuisine. There is a button called "Recipe Notes". Click on the button, a notepad will pop up. <br>
+Each individual recipe page is divided into three parts. <br>
+### Left Section: Image and Recipe information
+At the top is a picture of finished cuisine.Following the picture is information about the recipe itself. It contains recipe title, time needed to prepare and cook, calories per serving, and some tag information about dish type, diets, allergies. <br>
 PlaceHolder For Finished UI. <br>
-Now you can type in any note you would like to remind yourself. After editing, click "close", the note will automatically be saved to your device. <br>
-Next time when you want to see a note of the recipe, navigate to the recipe's page, click on the button "Recipe Notes", you will see the note you saved before. To edit it, change anything, and click "close". <br>
-Notice that _the note is only saved to those recipes you added to "My Recipes"_. <br>
-### Top-right: recipe information
-At the top right is information about the recipe itself. It contains recipe title, time needed to prepare and cook, calories per serving, and some tag information about dish type, diets, allergies. <br>
-Below the basic information, there is a paragraph about the nutrition facts, money costs per serving, rating of the recipe, and link to other similar recipes. <br>
-Besides the text information, there are two buttons: one at the left top of the box, which leads you back to the search result. another one is at the right top of the box, which allows you to add this recipe to My Recipes.
-### Bottom-left: ingredients
-At the bottom left, there is a list of ingredients required by the recipe. The - and + button beside "serving" is clickable, which allows you to change ingredients amounts based on the number of servings you choose.
-### Bottom-right: steps
-At the bottom right, there is a list of steps for cooking the recipe. At the top, it will tell you what equipment is needed. Follow the steps as you like, and enjoy your meal!
+Besides the text information, there are two buttons: one at the left top of the section, which leads you back to the search result. another one is at the right top of the section, which allows you to add this recipe to My Recipes.
+PlaceHolder For Finished UI. <br>
+### Middle Section: Ingredients
+At the middle (scroll down if you are using a mobile device), there is a list of ingredients required by the recipe.
+PlaceHolder For Finished UI. <br>
+### Right Section: Directions
+At the right, there is a list of steps for cooking the recipe. Follow the steps as you like, and enjoy your meal!
+PlaceHolder For Finished UI. <br>
 
 ## Fridge :tomato:
 "Fridge" is a feature we created for finding recipes by ingredients. Have some ingredients in the fridge but do not know what to cook? Click on the "Fridge" page. Type in some ingredients' names on the search bar on the left. A list of ingredient cards that matches the name will pop up with pictures. Click on the ingredients card, the ingredients will be added to the list on the right. Then you can click the search button on the button of the page. It will lead you to the Main Page with a list of recipes that utilize the ingredients you provide!
