@@ -12,7 +12,7 @@ Clicked on the page, you will be landed to the home page:
 * [A list of available functions](https://github.com/Dzhango/cse-110-team-6/wiki/How-to-use-recipe-manager#A-list-of-available-functions)
 
 ## Home Page :house:
-When you landed on the home page, there will be a list of recipes shown. Those are default recipes and are only a tiny bit of our entire recipe dataset!<be>
+When you landed on the home page, there will be a list of recipes shown. Those are default recipes and are only a tiny bit of our entire recipe dataset! <br>
 <img src="https://github.com/Dzhango/cse-110-team-6/blob/main/specs/wikisource/Capture.PNG" alt="Home Page Image" width="500"/> <br>
 To __search for recipes__, check the left of the screen. If there is not anything, click the green button on the left bottom to expand the view. <br> <br>
 In the search bar, you can type in any recipes you want to search for. Below the search bar, we provide __a list of filters__ hidden inside the four categories: Type, Time, Allergies, Diet. Each category is clickable, it will expand to a list of filters, which can be used to specify your search.<br>
